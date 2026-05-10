@@ -1,0 +1,1 @@
+{"root":["./src/api.ts","./src/main.tsx","./src/components/sealedboxdiagram.tsx","./src/components/sessionlinks.tsx","./src/components/primitives.tsx","./src/pages/audit.tsx","./src/pages/home.tsx","./src/pages/invite.tsx","./src/pages/party.tsx","./src/pages/session.tsx"],"version":"5.9.3"}
